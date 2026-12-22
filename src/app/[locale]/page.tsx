@@ -1,3 +1,4 @@
+import Work from "@/components/Work";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
@@ -20,6 +21,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
       <main id="main">
         <Hero t={t.hero} cvHref={CV_HREF} />
+        <Work t={t.work} />
 
         {/* About */}
         <Section id="about" title={t.about.title} className="border-t border-line">

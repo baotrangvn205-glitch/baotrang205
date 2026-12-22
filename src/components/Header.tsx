@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { localeLabels, locales, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 
-const sectionIds = ["about", "experience", "skills", "activities", "contact"] as const;
+const sectionIds = ["work", "about", "experience", "skills", "activities", "contact"] as const;
 
 export default function Header({ locale, nav, brand }: { locale: Locale; nav: Dictionary["nav"]; brand: string }) {
   const [scrolled, setScrolled] = useState(false);
@@ -91,7 +91,7 @@ export default function Header({ locale, nav, brand }: { locale: Locale; nav: Di
           <span className="text-accent">.</span>
         </a>
 
-        <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
           {links.map((link) => (
             <a
               key={link.id}
@@ -114,7 +114,7 @@ export default function Header({ locale, nav, brand }: { locale: Locale; nav: Di
           <LanguageSwitch className="ml-3" />
         </nav>
 
-        <div className="flex items-center gap-3 md:hidden">
+        <div className="flex items-center gap-3 lg:hidden">
           <LanguageSwitch />
           <button
             type="button"
@@ -138,7 +138,7 @@ export default function Header({ locale, nav, brand }: { locale: Locale; nav: Di
             role="dialog"
             aria-modal="true"
             aria-label={nav.menu}
-            className="fixed inset-0 z-50 flex flex-col bg-paper md:hidden"
+            className="fixed inset-0 z-50 flex flex-col bg-paper lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}

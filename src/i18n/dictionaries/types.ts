@@ -7,9 +7,33 @@ export type TimelineItem = {
   highlight?: { value: string; label: string };
 };
 
+export type WorkBrandKey = "avora" | "hiwagyu";
+
+export type WorkClip = {
+  id: number;
+  brand: string;
+  brandKey: WorkBrandKey;
+  title: string;
+  tag: string;
+  summary: string;
+  duration: string;
+  file: string;
+};
+
+export type WorkChannel = {
+  brand: string;
+  brandKey: WorkBrandKey;
+  platform: string;
+  handle: string;
+  image: string;
+  alt: string;
+  stats: { value: string; label: string }[];
+  summary: string;
+};
+
 export type Dictionary = {
   meta: { title: string; description: string; keywords: string[] };
-  nav: { about: string; experience: string; skills: string; activities: string; contact: string; menu: string; close: string; language: string; skip: string };
+  nav: { work: string; about: string; experience: string; skills: string; activities: string; contact: string; menu: string; close: string; language: string; skip: string };
   hero: {
     greeting: string;
     name: string;
@@ -20,6 +44,23 @@ export type Dictionary = {
     ctaCv: string;
     stories: string[];
     photoAlt: string;
+  };
+  work: {
+    title: string;
+    subtitle: string;
+    filterLabel: string;
+    filterAll: string;
+    brands: Record<WorkBrandKey, string>;
+    play: string;
+    close: string;
+    prev: string;
+    next: string;
+    openFull: string;
+    viewScreenshot: string;
+    channelsTitle: string;
+    channelsSubtitle: string;
+    clips: WorkClip[];
+    channels: WorkChannel[];
   };
   about: {
     title: string;
