@@ -41,7 +41,7 @@ const vi: Dictionary = {
     photoAlt: "Ảnh chân dung Nguyễn Thị Bảo Trang",
   },
   work: {
-    title: "Dự án nổi bật",
+    title: "Dự án đã thực hiện",
     subtitle: "Video ngắn và các kênh mạng xã hội mình từng tham gia sản xuất nội dung ở lĩnh vực nha khoa và F&B.",
     filterLabel: "Lọc dự án theo thương hiệu",
     filterAll: "Tất cả",
